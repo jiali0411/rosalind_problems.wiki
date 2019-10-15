@@ -53,3 +53,9 @@ What dose it do?
 - create the longest increasing subsequence function
 - modify the function for longest decreasing subsequence
 - print the results in the correct format
+
+Another sample dataset: 
+```txt
+9
+8 2 1 6 5 7 4 3 9
+```
